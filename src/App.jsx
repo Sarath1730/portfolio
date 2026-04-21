@@ -8,7 +8,7 @@ import Footer from './components/Footer';
 
 function App() {
   return (
-    <div className="bg-bg text-text min-h-screen font-inter selection:bg-primary/30 selection:text-white">
+    <div className="bg-bg text-text min-h-[100dvh] font-inter selection:bg-primary/30 selection:text-white overflow-x-hidden flex flex-col">
       <Navbar />
       <main>
         <Hero />

@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { FaHtml5, FaCss3Alt, FaJs, FaReact, FaJava, FaNodeJs } from 'react-icons/fa';
-import { SiSpringboot, SiMysql, SiPostgresql, SiTailwindcss } from 'react-icons/si';
+import { SiSpringboot, SiMysql, SiPostgresql } from 'react-icons/si';
 
 const Skills = () => {
   const skillCategories = [
@@ -10,8 +10,7 @@ const Skills = () => {
         { name: 'HTML5', icon: <FaHtml5 className="text-[#E34F26]" />, level: 90 },
         { name: 'CSS3', icon: <FaCss3Alt className="text-[#1572B6]" />, level: 85 },
         { name: 'JavaScript', icon: <FaJs className="text-[#F7DF1E]" />, level: 80 },
-        { name: 'React.js', icon: <FaReact className="text-[#61DAFB]" />, level: 75 },
-        { name: 'Tailwind CSS', icon: <SiTailwindcss className="text-[#06B6D4]" />, level: 85 },
+        { name: 'React.js', icon: <FaReact className="text-[#61DAFB]" />, level: 65 },
       ]
     },
     {

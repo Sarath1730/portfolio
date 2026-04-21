@@ -4,7 +4,7 @@ import { FaGithub, FaLinkedin } from 'react-icons/fa';
 
 const Hero = () => {
   return (
-    <section id="home" className="min-h-screen flex items-center justify-center pt-20 relative overflow-hidden">
+    <section id="home" className="min-h-[100dvh] flex items-center justify-center pt-20 relative overflow-hidden">
       {/* Background glowing orbs */}
       <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/20 rounded-full blur-[100px] -z-10 mix-blend-screen"></div>
       <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-emerald-500/20 rounded-full blur-[100px] -z-10 mix-blend-screen"></div>
@@ -25,7 +25,7 @@ const Hero = () => {
               <span className="text-sm text-text-muted font-medium">Available for work</span>
             </div>
 
-            <h1 className="text-5xl md:text-7xl font-bold font-outfit tracking-tight leading-tight">
+            <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold font-outfit tracking-tight leading-tight pt-8 lg:pt-0">
               Hi, I'm <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-emerald-400">Sarath</span>
               <br /> Full Stack Developer
             </h1>
@@ -34,12 +34,12 @@ const Hero = () => {
               An MCA graduate with a passion for building clean, responsive, and dynamic web applications. Quick learner and problem solver ready to bring ideas to life.
             </p>
 
-            <div className="flex flex-wrap items-center gap-4 pt-4">
-              <a href="#projects" className="px-8 py-4 rounded-xl bg-primary text-white font-semibold flex items-center space-x-2 hover:bg-blue-600 transition-all hover:scale-105 active:scale-95 shadow-lg shadow-primary/20">
+            <div className="flex flex-col sm:flex-row flex-wrap items-center gap-4 pt-4">
+              <a href="#projects" className="w-full sm:w-auto justify-center px-8 py-4 rounded-xl bg-primary text-white font-semibold flex items-center space-x-2 hover:bg-blue-600 transition-all hover:scale-105 active:scale-95 shadow-lg shadow-primary/20">
                 <span>View My Work</span>
                 <ArrowRight size={18} />
               </a>
-              <a href="/resume.pdf" download className="px-8 py-4 rounded-xl glass-panel text-white font-semibold flex items-center space-x-2 hover:bg-white/10 transition-all hover:scale-105 active:scale-95">
+              <a href="/resume.pdf" download className="w-full sm:w-auto justify-center px-8 py-4 rounded-xl glass-panel text-white font-semibold flex items-center space-x-2 hover:bg-white/10 transition-all hover:scale-105 active:scale-95 border border-white/10">
                 <span>Download Resume</span>
                 <Download size={18} />
               </a>
@@ -66,15 +66,15 @@ const Hero = () => {
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="hidden lg:flex justify-center relative"
+            className="flex justify-center relative mt-12 lg:mt-0"
           >
-            <div className="w-80 h-80 md:w-96 md:h-96 rounded-full bg-gradient-to-br from-primary/30 to-emerald-500/30 p-2 relative animate-[spin_10s_linear_infinite]">
+            <div className="w-64 h-64 sm:w-80 sm:h-80 md:w-96 md:h-96 rounded-full bg-gradient-to-br from-primary/30 to-emerald-500/30 p-2 relative animate-[spin_10s_linear_infinite]">
               <div className="w-full h-full rounded-full bg-bg border border-white/10 overflow-hidden flex items-center justify-center animate-[spin_10s_linear_infinite_reverse]">
-                <span className="text-8xl">🚀</span>
+                <span className="text-6xl md:text-8xl">🚀</span>
               </div>
             </div>
 
-            <div className="absolute top-10 right-10 glass-panel p-4 rounded-2xl animate-bounce" style={{ animationDuration: '3s' }}>
+            <div className="absolute top-0 right-0 sm:top-10 sm:right-10 glass-panel p-3 sm:p-4 rounded-2xl animate-bounce" style={{ animationDuration: '3s' }}>
               <div className="flex items-center space-x-3">
                 <div className="h-10 w-10 bg-blue-500/20 rounded-xl flex items-center justify-center text-blue-400">
                   <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" /></svg>
