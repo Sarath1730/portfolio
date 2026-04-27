@@ -22,12 +22,12 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'glass-panel py-3' : 'py-5 bg-transparent'}`}>
+    <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'glass-panel py-4' : 'py-6 bg-transparent'}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
           <div className="flex-shrink-0">
-            <a href="#home" className="text-2xl font-bold font-outfit text-primary tracking-tighter">
-              Sarath<span className="text-white">.dev</span>
+            <a href="#home" className="text-2xl font-extrabold tracking-tight text-gradient transition-colors">
+              Sarath.dev
             </a>
           </div>
 
@@ -36,7 +36,7 @@ const Navbar = () => {
               <a
                 key={link.name}
                 href={link.href}
-                className="text-text-muted hover:text-primary transition-colors text-sm font-medium"
+                className="text-text-muted hover:text-secondary transition-colors text-sm font-medium"
               >
                 {link.name}
               </a>
@@ -44,7 +44,7 @@ const Navbar = () => {
           </div>
 
           <div className="hidden md:block">
-            <a href="#contact" className="px-5 py-2.5 rounded-full bg-primary/10 text-primary border border-primary/20 hover:bg-primary hover:text-white transition-all font-medium text-sm">
+            <a href="#contact" className="px-6 py-2.5 rounded-full bg-gradient-btn text-white font-medium text-sm">
               Let's Talk
             </a>
           </div>
@@ -52,7 +52,7 @@ const Navbar = () => {
           <div className="md:hidden flex items-center">
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="text-text-muted hover:text-white focus:outline-none"
+              className="text-text-muted hover:text-white focus:outline-none transition-colors"
               aria-expanded={isOpen}
               aria-label={isOpen ? "Close menu" : "Open menu"}
             >
@@ -63,27 +63,25 @@ const Navbar = () => {
       </div>
 
       {/* Mobile Menu */}
-      {isOpen && (
-        <div className="md:hidden glass-panel absolute top-full left-0 w-full border-t border-white/5">
-          <div className="px-4 pt-2 pb-6 space-y-1">
-            {navLinks.map((link) => (
-              <a
-                key={link.name}
-                href={link.href}
-                className="block px-3 py-3 text-base font-medium text-text-muted hover:text-primary hover:bg-white/5 rounded-lg"
-                onClick={() => setIsOpen(false)}
-              >
-                {link.name}
-              </a>
-            ))}
-            <div className="pt-4">
-              <a href="#contact" onClick={() => setIsOpen(false)} className="block w-full text-center px-5 py-3 rounded-xl bg-primary text-white font-medium">
-                Let's Talk
-              </a>
-            </div>
+      <div className={`md:hidden absolute top-full left-0 w-full glass-panel transition-all duration-300 origin-top overflow-hidden ${isOpen ? 'opacity-100 scale-y-100' : 'opacity-0 scale-y-0 h-0 pointer-events-none'}`}>
+        <div className="px-4 pt-2 pb-6 space-y-2">
+          {navLinks.map((link) => (
+            <a
+              key={link.name}
+              href={link.href}
+              className="block px-4 py-3 text-sm font-medium text-text-muted hover:text-white hover:bg-primary/10 rounded-xl transition-colors"
+              onClick={() => setIsOpen(false)}
+            >
+              {link.name}
+            </a>
+          ))}
+          <div className="pt-4 px-2">
+            <a href="#contact" onClick={() => setIsOpen(false)} className="flex items-center justify-center w-full text-center px-5 py-3 rounded-xl bg-gradient-btn text-white font-medium transition-colors">
+              Let's Talk
+            </a>
           </div>
         </div>
-      )}
+      </div>
     </nav>
   );
 };
