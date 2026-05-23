@@ -9,11 +9,11 @@ const Contact = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
     setIsSubmitting(true);
-    
+
     // Extract data from the form
     const formData = new FormData(e.target);
     const data = Object.fromEntries(formData.entries());
-    
+
     // Check the submitted data in your browser's Developer Tools Console (F12)
     console.log("Form Submitted Data:", data);
 
